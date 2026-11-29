@@ -7,15 +7,15 @@
       "circolo": "MODENA",
       "stbl": 27.0,
       "ags": 108.0,
-      "pcc": null,
-      "sd": null,
-      "sd_est": 31.9,
+      "pcc": 2.0,
+      "sd": 30.1,
+      "sd_est": null,
       "cr": 72.2,
       "sr": 127.0,
       "idxN": 24.0,
       "idxV": 24.0,
       "var": 0.0,
-      "pending": true,
+      "pending": false,
       "link": "https://areariservata.federgolf.it/Risultati/ViewDetail/335dc6ce-4eeb-f111-84e7-3833c5cc230b",
       "top8": false,
       "n": 1
@@ -399,26 +399,6 @@
       "link": "https://areariservata.federgolf.it/Risultati/ViewDetail/02e118a3-8078-f111-ab0e-3833c5c99b81",
       "top8": false,
       "n": 20
-    },
-    {
-      "data": "04/07/2026",
-      "buche": "18",
-      "gara": "WEEKLY BPER BANCA CUP",
-      "circolo": "MODENA",
-      "stbl": 25.0,
-      "ags": 107.0,
-      "pcc": 0.0,
-      "sd": 31.0,
-      "sd_est": null,
-      "cr": 72.2,
-      "sr": 127.0,
-      "idxN": 21.2,
-      "idxV": 21.0,
-      "var": 0.2,
-      "pending": false,
-      "link": "https://areariservata.federgolf.it/Risultati/ViewDetail/d37802ce-b677-f111-ab0e-000d3a4cccf0",
-      "top8": false,
-      "n": 21
     }
   ],
   "stats": {
@@ -429,7 +409,7 @@
     "idx_fig": 24.0,
     "theoretical_idx": 26.4
   },
-  "updated_at": "28/11/2026 19:04",
+  "updated_at": "29/11/2026 09:36",
   "hist": [
     {
       "d": "14/04/2021",
@@ -1742,6 +1722,12 @@
     {
       "d": "15/11/2026",
       "sd": 31.0,
+      "iv": 24.0,
+      "in": 24.0
+    },
+    {
+      "d": "28/11/2026",
+      "sd": 30.1,
       "iv": 24.0,
       "in": 24.0
     }
