@@ -7,17 +7,17 @@
       "circolo": "MODENA",
       "stbl": 30.0,
       "ags": 105.0,
-      "pcc": null,
-      "sd": null,
-      "sd_est": 29.2,
+      "pcc": 1.0,
+      "sd": 28.3,
+      "sd_est": null,
       "cr": 72.2,
       "sr": 127.0,
       "idxN": 24.0,
       "idxV": 24.0,
       "var": 0.0,
-      "pending": true,
+      "pending": false,
       "link": "https://areariservata.federgolf.it/Risultati/ViewDetail/e5209f87-0eec-f111-84e7-70a8a5332a50",
-      "top8": false,
+      "top8": true,
       "n": 1
     },
     {
@@ -257,7 +257,7 @@
       "var": 0.3,
       "pending": false,
       "link": "https://areariservata.federgolf.it/Risultati/ViewDetail/e99e5f1f-cda3-f111-b8de-70a8a5a06624",
-      "top8": true,
+      "top8": false,
       "n": 13
     },
     {
@@ -399,37 +399,17 @@
       "link": "https://areariservata.federgolf.it/Risultati/ViewDetail/532f2bf5-3a7d-f111-ab0e-000d3a213cad",
       "top8": false,
       "n": 20
-    },
-    {
-      "data": "05/07/2026",
-      "buche": "18",
-      "gara": "GOLF MONKEY",
-      "circolo": "MODENA",
-      "stbl": 24.0,
-      "ags": 108.0,
-      "pcc": 0.0,
-      "sd": 31.9,
-      "sd_est": null,
-      "cr": 72.2,
-      "sr": 127.0,
-      "idxN": 22.2,
-      "idxV": 21.2,
-      "var": 1.0,
-      "pending": false,
-      "link": "https://areariservata.federgolf.it/Risultati/ViewDetail/02e118a3-8078-f111-ab0e-3833c5c99b81",
-      "top8": false,
-      "n": 21
     }
   ],
   "stats": {
     "n_best8": 8,
     "avg_sd": 26.4,
-    "avg_stbl": 30.2,
+    "avg_stbl": 30.1,
     "best_sd": 23.8,
     "idx_fig": 24.0,
     "theoretical_idx": 26.4
   },
-  "updated_at": "29/11/2026 19:29",
+  "updated_at": "30/11/2026 16:43",
   "hist": [
     {
       "d": "14/04/2021",
@@ -1748,6 +1728,12 @@
     {
       "d": "28/11/2026",
       "sd": 30.1,
+      "iv": 24.0,
+      "in": 24.0
+    },
+    {
+      "d": "29/11/2026",
+      "sd": 28.3,
       "iv": 24.0,
       "in": 24.0
     }
