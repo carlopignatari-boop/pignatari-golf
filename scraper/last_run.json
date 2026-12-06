@@ -7,15 +7,15 @@
       "circolo": "MODENA",
       "stbl": 25.0,
       "ags": 110.0,
-      "pcc": null,
-      "sd": null,
-      "sd_est": 33.6,
+      "pcc": 0.0,
+      "sd": 33.6,
+      "sd_est": null,
       "cr": 72.2,
       "sr": 127.0,
       "idxN": 24.0,
       "idxV": 24.0,
       "var": 0.0,
-      "pending": true,
+      "pending": false,
       "link": "https://areariservata.federgolf.it/Risultati/ViewDetail/56848ce5-c5f0-f111-84eb-6045bd89aa9a",
       "top8": false,
       "n": 1
@@ -399,26 +399,6 @@
       "link": "https://areariservata.federgolf.it/Risultati/ViewDetail/b4aefb12-cc82-f111-ab0f-000d3a4cccf0",
       "top8": true,
       "n": 20
-    },
-    {
-      "data": "11/07/2026",
-      "buche": "18",
-      "gara": "WEGOLFERS PLAY TOUR",
-      "circolo": "MODENA",
-      "stbl": 25.0,
-      "ags": 108.0,
-      "pcc": 0.0,
-      "sd": 31.9,
-      "sd_est": null,
-      "cr": 72.2,
-      "sr": 127.0,
-      "idxN": 22.3,
-      "idxV": 22.2,
-      "var": 0.1,
-      "pending": false,
-      "link": "https://areariservata.federgolf.it/Risultati/ViewDetail/532f2bf5-3a7d-f111-ab0e-000d3a213cad",
-      "top8": false,
-      "n": 21
     }
   ],
   "stats": {
@@ -429,7 +409,7 @@
     "idx_fig": 24.0,
     "theoretical_idx": 26.4
   },
-  "updated_at": "05/12/2026 19:27",
+  "updated_at": "06/12/2026 14:17",
   "hist": [
     {
       "d": "14/04/2021",
@@ -1754,6 +1734,12 @@
     {
       "d": "29/11/2026",
       "sd": 28.3,
+      "iv": 24.0,
+      "in": 24.0
+    },
+    {
+      "d": "05/12/2026",
+      "sd": 33.6,
       "iv": 24.0,
       "in": 24.0
     }
