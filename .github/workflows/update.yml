@@ -15,10 +15,10 @@ jobs:
 
     steps:
       - name: Checkout repo
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Setup Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: '3.12'
 
@@ -33,6 +33,15 @@ jobs:
           FIG_USERNAME: ${{ secrets.FIG_USERNAME }}
           FIG_PASSWORD: ${{ secrets.FIG_PASSWORD }}
         run: python scraper/fetch_fig.py
+
+      - name: Carica screenshot di debug del login
+        if: failure()
+        uses: actions/upload-artifact@v7
+        with:
+          name: debug-login-${{ github.run_id }}-${{ github.run_attempt }}
+          path: scraper/debug_login_*.png
+          if-no-files-found: ignore
+          retention-days: 7
 
       - name: Commit e push index.html aggiornato
         run: |
