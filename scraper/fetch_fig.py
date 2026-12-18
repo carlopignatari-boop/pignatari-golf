@@ -14,9 +14,13 @@ from playwright.sync_api import sync_playwright, TimeoutError as PWTimeout
 FIG_URL = "https://areariservata.federgolf.it"
 USERNAME = os.environ["FIG_USERNAME"]
 PASSWORD = os.environ["FIG_PASSWORD"]
+LOGIN_ATTEMPTS = 2
+LOGIN_RETRY_WAIT_S = 30
+DEBUG_DIR = os.path.dirname(os.path.abspath(__file__))
 
 
-def login(page):
+def _attempt_login(page):
+    """Un singolo tentativo di login. Ritorna True se loggato."""
     print("Navigo su FIG...")
     page.goto(FIG_URL, wait_until="domcontentloaded")
     page.wait_for_timeout(2000)
@@ -24,7 +28,7 @@ def login(page):
     # Se già loggato
     if "PIGNATARI" in page.content():
         print("Già loggato")
-        return
+        return True
 
     # Il sito fa redirect a un portale SSO esterno
     # Aspetto che la pagina si stabilizzi
@@ -36,7 +40,7 @@ def login(page):
     content = page.content()
     if "PIGNATARI" in content:
         print("Loggato dopo redirect")
-        return
+        return True
 
     # Provo vari selettori per il form SSO
     for sel in ['input[name="Username"]', 'input[name="username"]',
@@ -77,12 +81,38 @@ def login(page):
     page.wait_for_load_state("networkidle", timeout=15000)
     page.wait_for_timeout(2000)
 
-    if "PIGNATARI" not in page.content():
-        # Salvo screenshot per debug
-        page.screenshot(path="scraper/debug_login.png")
-        raise RuntimeError(f"Login FIG fallito. URL: {page.url}")
+    return "PIGNATARI" in page.content()
 
-    print("Login OK")
+
+def _debug_screenshot(page, attempt):
+    """Salva uno screenshot della pagina di login, svuotando prima i campi
+    del form per non esporre le credenziali nell'artifact."""
+    path = os.path.join(DEBUG_DIR, f"debug_login_{attempt}.png")
+    try:
+        page.evaluate(
+            "() => document.querySelectorAll('input').forEach(i => { i.value = ''; })"
+        )
+        page.screenshot(path=path, full_page=True)
+        print(f"Screenshot di debug salvato: {path}")
+    except Exception as e:
+        print(f"Screenshot di debug non riuscito: {e}")
+
+
+def login(page):
+    for attempt in range(1, LOGIN_ATTEMPTS + 1):
+        print(f"Login FIG: tentativo {attempt}/{LOGIN_ATTEMPTS}")
+        try:
+            if _attempt_login(page):
+                print("Login OK")
+                return
+            print(f"Tentativo {attempt} non riuscito. URL: {page.url}")
+        except PWTimeout as e:
+            print(f"Tentativo {attempt}: timeout ({e})")
+        _debug_screenshot(page, attempt)
+        if attempt < LOGIN_ATTEMPTS:
+            print(f"Attendo {LOGIN_RETRY_WAIT_S}s prima di riprovare...")
+            page.wait_for_timeout(LOGIN_RETRY_WAIT_S * 1000)
+    raise RuntimeError(f"Login FIG fallito dopo {LOGIN_ATTEMPTS} tentativi. URL: {page.url}")
 
 
 def parse_rows(page):
