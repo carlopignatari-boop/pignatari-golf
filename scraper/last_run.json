@@ -1,6 +1,26 @@
 {
   "gare": [
     {
+      "data": "19/12/2026",
+      "buche": "18",
+      "gara": "TUCANO RACE TO SCOTLAND",
+      "circolo": "MODENA",
+      "stbl": 31.0,
+      "ags": 104.0,
+      "pcc": 1.0,
+      "sd": 27.4,
+      "sd_est": null,
+      "cr": 72.2,
+      "sr": 127.0,
+      "idxN": 23.9,
+      "idxV": 24.0,
+      "var": -0.1,
+      "pending": false,
+      "link": "https://areariservata.federgolf.it/Risultati/ViewDetail/e8026a7f-c9fb-f111-a2d0-000d3aaff17e",
+      "top8": true,
+      "n": 1
+    },
+    {
       "data": "13/12/2026",
       "buche": "18",
       "gara": "COPPA FAMIGLIA",
@@ -18,7 +38,7 @@
       "pending": false,
       "link": "https://areariservata.federgolf.it/Risultati/ViewDetail/199f396b-0cf7-f111-a2ce-70a8a5332a50",
       "top8": true,
-      "n": 1
+      "n": 2
     },
     {
       "data": "12/12/2026",
@@ -38,7 +58,7 @@
       "pending": false,
       "link": "https://areariservata.federgolf.it/Risultati/ViewDetail/c8598cd7-44f6-f111-a2d0-7ced8d8d00a1",
       "top8": false,
-      "n": 2
+      "n": 3
     },
     {
       "data": "08/12/2026",
@@ -58,7 +78,7 @@
       "pending": false,
       "link": "https://areariservata.federgolf.it/Risultati/ViewDetail/62e7ff8c-30f3-f111-84e9-70a8a532fcae",
       "top8": true,
-      "n": 3
+      "n": 4
     },
     {
       "data": "05/12/2026",
@@ -78,7 +98,7 @@
       "pending": false,
       "link": "https://areariservata.federgolf.it/Risultati/ViewDetail/56848ce5-c5f0-f111-84eb-6045bd89aa9a",
       "top8": false,
-      "n": 4
+      "n": 5
     },
     {
       "data": "29/11/2026",
@@ -98,7 +118,7 @@
       "pending": false,
       "link": "https://areariservata.federgolf.it/Risultati/ViewDetail/e5209f87-0eec-f111-84e7-70a8a5332a50",
       "top8": true,
-      "n": 5
+      "n": 6
     },
     {
       "data": "28/11/2026",
@@ -118,7 +138,7 @@
       "pending": false,
       "link": "https://areariservata.federgolf.it/Risultati/ViewDetail/335dc6ce-4eeb-f111-84e7-3833c5cc230b",
       "top8": false,
-      "n": 6
+      "n": 7
     },
     {
       "data": "15/11/2026",
@@ -138,7 +158,7 @@
       "pending": false,
       "link": "https://areariservata.federgolf.it/Risultati/ViewDetail/267028d4-0be1-f111-84e8-70a8a5332a50",
       "top8": false,
-      "n": 7
+      "n": 8
     },
     {
       "data": "08/11/2026",
@@ -157,8 +177,8 @@
       "var": 0.0,
       "pending": false,
       "link": "https://areariservata.federgolf.it/Risultati/ViewDetail/82868286-8cdb-f111-84e8-70a8a532fcae",
-      "top8": true,
-      "n": 8
+      "top8": false,
+      "n": 9
     },
     {
       "data": "07/11/2026",
@@ -178,7 +198,7 @@
       "pending": false,
       "link": "https://areariservata.federgolf.it/Risultati/ViewDetail/6da3a382-c6da-f111-84e8-7c1e524f85e3",
       "top8": false,
-      "n": 9
+      "n": 10
     },
     {
       "data": "31/10/2026",
@@ -198,7 +218,7 @@
       "pending": false,
       "link": "https://areariservata.federgolf.it/Risultati/ViewDetail/fcac020b-49d5-f111-a05b-6045bd89aa9a",
       "top8": true,
-      "n": 10
+      "n": 11
     },
     {
       "data": "17/10/2026",
@@ -218,7 +238,7 @@
       "pending": false,
       "link": "https://areariservata.federgolf.it/Risultati/ViewDetail/cac604a1-43ca-f111-a05a-70a8a55f4fe2",
       "top8": false,
-      "n": 11
+      "n": 12
     },
     {
       "data": "11/10/2026",
@@ -238,7 +258,7 @@
       "pending": false,
       "link": "https://areariservata.federgolf.it/Risultati/ViewDetail/d412872b-9cc5-f111-aaad-7ced8d8bfeb7",
       "top8": true,
-      "n": 12
+      "n": 13
     },
     {
       "data": "04/10/2026",
@@ -258,7 +278,7 @@
       "pending": false,
       "link": "https://areariservata.federgolf.it/Risultati/ViewDetail/9b295532-1dc0-f111-aaad-6045bd8d0cd6",
       "top8": false,
-      "n": 13
+      "n": 14
     },
     {
       "data": "26/09/2026",
@@ -278,7 +298,7 @@
       "pending": false,
       "link": "https://areariservata.federgolf.it/Risultati/ViewDetail/daff4b29-cab9-f111-aaae-000d3aa9a289",
       "top8": false,
-      "n": 14
+      "n": 15
     },
     {
       "data": "19/09/2026",
@@ -298,7 +318,7 @@
       "pending": false,
       "link": "https://areariservata.federgolf.it/Risultati/ViewDetail/6ef0e3f0-c2b4-f111-aaac-6045bd96fca1",
       "top8": false,
-      "n": 15
+      "n": 16
     },
     {
       "data": "12/09/2026",
@@ -318,7 +338,7 @@
       "pending": false,
       "link": "https://areariservata.federgolf.it/Risultati/ViewDetail/123c67c5-d0ae-f111-aaac-6045bd96fca1",
       "top8": true,
-      "n": 16
+      "n": 17
     },
     {
       "data": "29/08/2026",
@@ -338,7 +358,7 @@
       "pending": false,
       "link": "https://areariservata.federgolf.it/Risultati/ViewDetail/e99e5f1f-cda3-f111-b8de-70a8a5a06624",
       "top8": false,
-      "n": 17
+      "n": 18
     },
     {
       "data": "22/08/2026",
@@ -358,7 +378,7 @@
       "pending": false,
       "link": "https://areariservata.federgolf.it/Risultati/ViewDetail/d9c202ef-419e-f111-b8db-70a8a560489e",
       "top8": true,
-      "n": 18
+      "n": 19
     },
     {
       "data": "20/08/2026",
@@ -378,38 +398,18 @@
       "pending": false,
       "link": "https://areariservata.federgolf.it/Risultati/ViewDetail/bd88e282-999c-f111-b8db-7c1e5228daa9",
       "top8": false,
-      "n": 19
-    },
-    {
-      "data": "16/08/2026",
-      "buche": "18",
-      "gara": "GREEN PASS CARD TROPHY - 1^ PROVA",
-      "circolo": "MODENA",
-      "stbl": 28.0,
-      "ags": 105.0,
-      "pcc": 0.0,
-      "sd": 30.3,
-      "sd_est": null,
-      "cr": 72.0,
-      "sr": 123.0,
-      "idxN": 23.6,
-      "idxV": 23.3,
-      "var": 0.3,
-      "pending": false,
-      "link": "https://areariservata.federgolf.it/Risultati/ViewDetail/2885f5db-8099-f111-b8db-7c1e524eabf7",
-      "top8": false,
       "n": 20
     }
   ],
   "stats": {
     "n_best8": 8,
-    "avg_sd": 25.9,
-    "avg_stbl": 33.0,
+    "avg_sd": 25.8,
+    "avg_stbl": 33.1,
     "best_sd": 23.0,
-    "idx_fig": 24.0,
-    "theoretical_idx": 25.9
+    "idx_fig": 23.9,
+    "theoretical_idx": 25.8
   },
-  "updated_at": "19/12/2026 16:00",
+  "updated_at": "20/12/2026 10:40",
   "hist": [
     {
       "d": "14/04/2021",
@@ -1760,6 +1760,12 @@
       "sd": 23.0,
       "iv": 24.0,
       "in": 24.0
+    },
+    {
+      "d": "19/12/2026",
+      "sd": 27.4,
+      "iv": 24.0,
+      "in": 23.9
     }
   ]
 }
